@@ -76,16 +76,16 @@ The ultimate goal of any learning project is to find the best model, the one the
 
 A checkpoint is a python dictionary that typically includes the following:
 
-1- The network structure: input and output sizes and Hidden layers to be able to reconstruct the model at loading time.
+* The network structure: input and output sizes and Hidden layers to be able to reconstruct the model at loading time.
 
-2- The model state dict: includes parameters of the network layers that are learned during training, you get it by calling this method on your model instance.
+* The model state dict: includes parameters of the network layers that are learned during training, you get it by calling this method on your model instance.
 model.state_dict()
 
-3- The optimizer state dict: In case you are saving the latest checkpoint to continue training later, you need to save the optimizer’s state as well.
+* The optimizer state dict: In case you are saving the latest checkpoint to continue training later, you need to save the optimizer’s state as well.
 you get it by calling this method on an optimizer’s instance.
 optimizer.state_dict()
 
-4- Additional info: You may need to store additional info, like a number of epochs and your class to index mapping in your checkpoint.
+* Additional info: You may need to store additional info, like a number of epochs and your class to index mapping in your checkpoint.
 
 ![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP2/Documentation/6.4.PNG)
 
