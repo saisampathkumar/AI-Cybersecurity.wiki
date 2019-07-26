@@ -27,19 +27,19 @@ We're curating (or dealing with) a touchy database and might want to discharge a
 
 First We Create a Simple Database. The project generates Parallel Databases. Instinctively, we need to have the option to question our database and assess whether the consequence of the inquiry is releasing "private" data
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3/Documentaion/1.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3(Introduction%20to%20differential%20privacy)/Documentaion/1.PNG)
 
 we quantified the distinction between each parallel db's question result and the inquiry result for the whole database and afterward determined the maximum worth.
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3/Documentaion/2.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3(Introduction%20to%20differential%20privacy)/Documentaion/2.PNG)
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3/Documentaion/3.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3(Introduction%20to%20differential%20privacy)/Documentaion/3.PNG)
 
 ### Perform a Differencing Attack on Row 10
 
 we gauged the contrast between each parallel db's question result and the inquiry result for the whole database and after that determined the maximum worth
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3/Documentaion/4.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/ICP3(Introduction%20to%20differential%20privacy)/Documentaion/4.PNG)
 
 *** 
 
