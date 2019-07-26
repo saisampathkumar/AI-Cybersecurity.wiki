@@ -36,76 +36,75 @@ The main objective of this assignment is to:
 
 ### Below is the flowchart of the Code how it works
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Flowchart%201.png)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Flowchart%201.png)
 
 ### Downloading the CIFAR10 Data
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Downloading%20Cifar10%20Data.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Downloading%20Cifar10%20Data.PNG)
 
 ### Printing Samples of CIFAR Data
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Printing%20Samples%20of%20CIFAR10%20data.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Printing%20Samples%20of%20CIFAR10%20data.PNG)
 
 ### Defining the model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/CNN%20Model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/CNN%20Model.PNG)
 
 ### Training Target Model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Traiing%20CNN%20Model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Traiing%20CNN%20Model.PNG)
 
 ### Training Shadow model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Training%20shadow%20model.PNG)
-
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Training%20shadow%20model.PNG)
 
 ### Defining Attack Model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Attack%20Model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Attack%20Model.PNG)
 
 ### Evaluting Models
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Evaluation%20of%20attack%20model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Evaluation%20of%20attack%20model.PNG)
 
 ## 2. Membership Attack with Different Architecture Model :
 
 ### Below is the flowchart of the Code how it works
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Flowchart%202.png)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Flowchart%202.png)
 
 ### Downloading both STL10 and CIFAR10 Data
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Downloading%20both%20Cifar10%20and%20STL10%20Data.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Downloading%20both%20Cifar10%20and%20STL10%20Data.PNG)
 
 ### Printing Samples of CIFAR and STL10 Data
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Printing%20Samples%20of%20both%20CIFAR10%20and%20STL10%20data.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Printing%20Samples%20of%20both%20CIFAR10%20and%20STL10%20data.PNG)
 
 ### Defining CNN models
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Shadow%20Model%20Dense%20or%20Fully%20Connected%20Model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Shadow%20Model%20Dense%20or%20Fully%20Connected%20Model.PNG)
 
 ### Defining Shadow (Fully connected) model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Trainign%20of%20shadow%20model%20for%20diff%20data%20sets.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Trainign%20of%20shadow%20model%20for%20diff%20data%20sets.PNG)
 
 ### Training Target Model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Traiing%20CNN%20Model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Traiing%20CNN%20Model.PNG)
 
 ### Training Shadow model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Training%20shadow%20model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Training%20shadow%20model.PNG)
 
 ### Defining Attack Model
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Attack%20Model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Attack%20Model.PNG)
 
 ### Evaluting Models
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Evaluation%20of%20attack%20model.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Evaluation%20of%20attack%20model.PNG)
 
 ## OUTPUT:
 
-![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab%202/Documentation/Ouput.PNG)
+![](https://github.com/saisampathkumar/AI-Cybersecurity/blob/master/Lab2/Documentation/Ouput.PNG)
 
